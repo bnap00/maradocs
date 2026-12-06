@@ -1,6 +1,6 @@
 {
   "name": "maradocs",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "license": "MIT",
   "private": true,
   "description": "MaraDocs \u2014 a Docker-first publishing system that lets agents ship static HTML reports through a CLI or REST API, then return durable URLs with controlled access.",

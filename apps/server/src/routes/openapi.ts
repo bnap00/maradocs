@@ -142,7 +142,7 @@ export const openapiSpec = {
   openapi: "3.1.0",
   info: {
     title: "MaraDocs API",
-    version: "0.1.0",
+    version: "0.2.0",
     description:
       "Machine API for publishing static HTML reports and managing repositories, documents, and versions. " +
       "Machine endpoints (/api/v1/repos…) require a MaraDocs API key sent as a bearer token; every key belongs to a user account " +
