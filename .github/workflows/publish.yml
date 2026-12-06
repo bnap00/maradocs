@@ -62,11 +62,8 @@ jobs:
 
       # --no-git-checks: tag pushes check out a detached HEAD, which pnpm's
       # "must be on main" publish check would otherwise reject.
-      - name: Publish shared (@maradocs/shared)
-        run: pnpm --filter @maradocs/shared publish --provenance --no-git-checks
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }} # fallback only; OIDC is tried first
-
+      # CLI and skill are self-contained (shared is bundled into the CLI), so they
+      # publish first: a failure in the shared/server steps can't block them.
       - name: Publish CLI (@maradocs/cli)
         run: pnpm --filter ./packages/cli publish --provenance --no-git-checks
         env:
@@ -74,6 +71,11 @@ jobs:
 
       - name: Publish skill (@maradocs/skill)
         run: pnpm --filter @maradocs/skill publish --provenance --no-git-checks
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }} # fallback only; OIDC is tried first
+
+      - name: Publish shared (@maradocs/shared)
+        run: pnpm --filter @maradocs/shared publish --provenance --no-git-checks
         env:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }} # fallback only; OIDC is tried first
 
