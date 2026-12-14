@@ -18,7 +18,7 @@
     "sync:check": "node scripts/sync.mjs --check"
   },
   "dependencies": {
-    "fflate": "^0.8.3",
+    "fflate": "^0.8.4",
     "hono": "^4.13.19",
     "lucide-react": "^0.469.0",
     "react": "^19.2.7",
@@ -26,17 +26,17 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@cloudflare/vitest-plugin": "^1.8.5",
-    "@cloudflare/workers-types": "^5.20261119.1",
+    "@cloudflare/vitest-plugin": "^1.11.3",
+    "@cloudflare/workers-types": "^5.20261209.1",
     "@types/node": "^22.20.0",
-    "@types/react": "^19.2.17",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.2.3",
-    "@vitejs/plugin-react": "^6.0.2",
+    "@vitejs/plugin-react": "^6.3.1",
     "tsx": "^4.22.4",
     "typescript": "^5.9.3",
-    "vite": "^8.1.7",
+    "vite": "^8.4.2",
     "vitest": "^4.1.12",
-    "wrangler": "^4.165.0"
+    "wrangler": "^4.173.1"
   },
   "cloudflare": {
     "label": "MaraDocs",
